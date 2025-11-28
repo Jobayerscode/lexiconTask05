@@ -1,0 +1,14 @@
+A:\MSI\Lexicon\task05\scr\GarageApp\bin\Debug\net9.0\GarageApp.exe
+A:\MSI\Lexicon\task05\scr\GarageApp\bin\Debug\net9.0\GarageApp.deps.json
+A:\MSI\Lexicon\task05\scr\GarageApp\bin\Debug\net9.0\GarageApp.runtimeconfig.json
+A:\MSI\Lexicon\task05\scr\GarageApp\bin\Debug\net9.0\GarageApp.dll
+A:\MSI\Lexicon\task05\scr\GarageApp\bin\Debug\net9.0\GarageApp.pdb
+A:\MSI\Lexicon\task05\scr\GarageApp\obj\Debug\net9.0\GarageApp.GeneratedMSBuildEditorConfig.editorconfig
+A:\MSI\Lexicon\task05\scr\GarageApp\obj\Debug\net9.0\GarageApp.AssemblyInfoInputs.cache
+A:\MSI\Lexicon\task05\scr\GarageApp\obj\Debug\net9.0\GarageApp.AssemblyInfo.cs
+A:\MSI\Lexicon\task05\scr\GarageApp\obj\Debug\net9.0\GarageApp.csproj.CoreCompileInputs.cache
+A:\MSI\Lexicon\task05\scr\GarageApp\obj\Debug\net9.0\GarageApp.dll
+A:\MSI\Lexicon\task05\scr\GarageApp\obj\Debug\net9.0\refint\GarageApp.dll
+A:\MSI\Lexicon\task05\scr\GarageApp\obj\Debug\net9.0\GarageApp.pdb
+A:\MSI\Lexicon\task05\scr\GarageApp\obj\Debug\net9.0\GarageApp.genruntimeconfig.cache
+A:\MSI\Lexicon\task05\scr\GarageApp\obj\Debug\net9.0\ref\GarageApp.dll
