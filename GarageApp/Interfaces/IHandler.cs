@@ -1,12 +1,13 @@
 public interface IHandler
 {
-    void CreateGarage(int capacity);
     bool GarageExists { get; }
-    string AddVehicleFromInput();
-    string RemoveVehicleByRegistration(string reg);
-    IEnumerable<IVehicle> ListAllVehicles();
-    IDictionary<string, int> ListTypesAndCounts();
-    IVehicle FindVehicle(string reg);
-    IEnumerable<IVehicle> SearchVehiclesByCriteria(Dictionary<string, string> criteria);
-    string PopulateRandom(int number);
+    
+    void CreateGarage(int capacity);
+    string ParkVehicle(IVehicle vehicle);
+    string RemoveVehicle(string registrationNumber);
+    IEnumerable<IVehicle> GetAllVehicles();
+    Dictionary<string, int> GetVehicleTypeCounts();
+    IVehicle FindVehicle(string registrationNumber);
+    IEnumerable<IVehicle> SearchVehicles(Dictionary<string, string> criteria);
+    string PopulateGarage(int numberOfVehicles);
 }

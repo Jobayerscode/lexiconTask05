@@ -12,3 +12,4 @@ A:\MSI\Lexicon\task05\scr\GarageApp\obj\Debug\net9.0\refint\GarageApp.dll
 A:\MSI\Lexicon\task05\scr\GarageApp\obj\Debug\net9.0\GarageApp.pdb
 A:\MSI\Lexicon\task05\scr\GarageApp\obj\Debug\net9.0\GarageApp.genruntimeconfig.cache
 A:\MSI\Lexicon\task05\scr\GarageApp\obj\Debug\net9.0\ref\GarageApp.dll
+A:\MSI\Lexicon\task05\scr\GarageApp\obj\Debug\net9.0\GarageApp.sourcelink.json
